@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the Mind on Task Android app handles app usage, permissions, purchases, and your privacy choices.">
+  <title>Privacy Policy | Mind on Task</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #eef2fa;
+      --surface: #fff;
+      --text: #141d32;
+      --muted: #526078;
+      --accent: #293ea2;
+      --line: #d6dff1;
+      --highlight: #f1f4ff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--text); font: 1rem/1.65 system-ui, sans-serif; }
+    main { width: min(100%, 53rem); margin-inline: auto; padding: clamp(1rem, 4vw, 2.75rem) 1rem 3rem; }
+    article { background: var(--surface); border: 1px solid var(--line); border-radius: 1.25rem; padding: clamp(1.15rem, 4vw, 3rem); }
+    header { padding-bottom: 1.3rem; }
+    .brand { color: var(--accent); font-weight: 750; margin: 0 0 .5rem; }
+    .date { color: var(--muted); font-size: .9rem; margin: .5rem 0 0; }
+    h1, h2, h3 { line-height: 1.24; letter-spacing: -.018em; }
+    h1 { font-size: clamp(2.05rem, 7vw, 3.3rem); margin: 0; }
+    h2 { font-size: clamp(1.25rem, 4vw, 1.6rem); margin: 0 0 .8rem; }
+    h3 { font-size: 1.1rem; margin: 1.45rem 0 .3rem; }
+    p { margin: .65rem 0; }
+    section { border-top: 1px solid var(--line); margin-top: 1.6rem; padding-top: 1.35rem; }
+    .summary { margin: 0; padding: .9rem 1.05rem; background: var(--highlight); border-radius: .75rem; }
+    a { color: var(--accent); text-underline-offset: .18em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    ol { padding-inline-start: 1.4rem; }
+    li + li { margin-top: .5rem; }
+    @media (prefers-color-scheme: dark) {
+      :root { --background: #111522; --surface: #192136; --text: #edf1ff; --muted: #b0bfdc;
+        --accent: #a9b9ff; --line: #3b4863; --highlight: #242e4b; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <p class="brand">Mind on Task</p>
+        <h1>Privacy Policy</h1>
+        <p class="date">Effective <time datetime="2026-12-01">December 1, 2026</time></p>
+      </header>
+      <p class="summary">This policy applies to the Mind on Task Android app, shown as MindOnTask on your device. You can use it without creating a Mind on Task account. The developer does not receive your app usage, schedule or work history through the app. Google Play processes purchases and billing diagnostics.</p>
+
+      <section aria-labelledby="on-device">
+        <h2 id="on-device">Information used on your device</h2>
+        <h3>App list, settings and work history</h3>
+        <p>Mind on Task reads the names, icons and Android package identifiers of launchable apps so you can choose which apps to limit or which notifications to hide. It saves your choices, device and app preferences, schedule and event titles, work and rest sessions, check-in answers, statistics and bonus minutes in its private Android storage. It also saves local trial and access status.</p>
+        <h3>Accessibility Service</h3>
+        <p>If you consent and enable this service in Android, it can operate while another app is open. It uses window changes and metadata such as the app package, activity class, window identifier, type and focus to identify the app in use. When needed, it gets the root accessibility node for its package and window ID. It uses this information to apply limits you set, show check-ins and schedule or break reminders, and return to Android Home if you choose game compatibility for a limited app. It does not extract screen text, browse child nodes, capture screenshots or record video or audio.</p>
+        <p>The service checks system audio mode and whether cameras are in use to avoid interrupting calls or camera use. These signals are kept temporarily in memory. The app does not open a camera or access its output.</p>
+        <p>If you separately enable the YouTube mini-window option, the service checks whether the window is in picture-in-picture, which app owns it and whether Android offers a close action. It records visible time locally and may request that action when your limit is reached.</p>
+        <h3>Usage Access</h3>
+        <p>If you grant Usage Access, Mind on Task reads the app package, activity class and times from Android’s app-usage events, along with screen, lock and device startup or shutdown events. It uses these signals and local foreground observations to measure time in apps, enforce daily limits and calculate phone-activity statistics during work.</p>
+        <h3>Notification Access</h3>
+        <p>If you grant Notification Access, Mind on Task checks the posting app, notification category, whether Android allows dismissal and the system key used to dismiss it. It can dismiss eligible notifications already posted by the apps you select. It does not read or store notification titles or message text. Android may show the notification or play its sound before dismissal. Calls, alarms and protected alerts are excluded from filtering.</p>
+        <h3>Reminders, sound and connected watches</h3>
+        <p>Android notification, alarm and vibration controls support reminders, check-ins and limit warnings. If you choose precise reminders, the app may ask for exact-alarm access. It can use Android sound settings to switch to vibrate during work and restore the previous state. If you enable watch notifications, Android may mirror check-ins and schedule reminders to a paired watch. A reminder can include an event title you entered.</p>
+      </section>
+
+      <section aria-labelledby="billing">
+        <h2 id="billing">Google Play purchases and diagnostics</h2>
+        <p>Mind on Task uses Google Play Billing to show the one-time purchase, confirm ownership and restore access. Google Play handles payment and your Google account. Mind on Task does not receive your payment card details or Google password. Google Play sends purchase status and signed purchase information to the app, including a purchase token. The app verifies the signature, saves the purchase proof locally and uses the token to acknowledge the purchase to Google Play. It may retain a hash of a revoked token to prevent reuse of the local proof. The app checks network availability when it verifies ownership.</p>
+        <p>The Google Play Billing library can send billing operation and diagnostic events to Google. These can include billing results, app and library versions, and device, language, time zone and network information used to deliver diagnostics. Mind on Task does not attach your schedule, check-in answers, app-usage history or notification content to these events. The app has no advertising, developer-operated usage analytics, or cloud sync. Google handles its data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      </section>
+
+      <section aria-labelledby="choices">
+        <h2 id="choices">Storage, retention and your choices</h2>
+        <p>Android’s app sandbox protects the app’s private records. The app excludes its saved preferences and history from Android cloud backup and device transfer. Settings and history can remain available across app updates. Recent foreground observations are pruned as the quota history rolls forward. Daily limit confirmations are replaced when the quota period changes. Other saved records remain until removed in the app where supported or until you clear the app’s data. The billing library can temporarily queue diagnostics for delivery.</p>
+        <ol>
+          <li><strong>Stop an access.</strong> Turn off Accessibility, Usage Access or Notification Access for Mind on Task in Android settings. This stops the features that depend on that access. Previously saved records remain on the device.</li>
+          <li><strong>Delete local app data.</strong> In Android, open <strong>Settings → Apps → MindOnTask → Storage</strong> and choose <strong>Clear storage</strong> or <strong>Clear data</strong>. You can also uninstall the app. Menu names vary by device.</li>
+          <li><strong>Manage purchases.</strong> Clearing local data removes the app’s copy of the purchase proof. Google Play keeps its own transaction records. Use Google Play to manage your purchases or restore access in the app with the account that made the purchase.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="contact">
+        <h2 id="contact">Contact and this website</h2>
+        <p>For privacy questions or requests, contact Mind on Task support at <a href="mailto:skyminders@gmail.com">skyminders@gmail.com</a>. If you email support, we receive your email address and the information you include so we can respond.</p>
+        <p>GitHub Pages hosts this policy. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
